@@ -4,8 +4,8 @@ This repository hosts only a small public entry page. The actual panel retains i
 
 <!-- ROBOT_PANEL_ENTRY_BEGIN -->
 
-[打开状态面板](https://opposition-textbook-fallen-got.trycloudflare.com/)
+[打开状态面板](https://loves-budget-adrian-obituaries.trycloudflare.com/)
 
-入口更新：2026-11-25 21:54:23 北京时间
+入口更新：2026-12-08 09:22:42 北京时间
 
 <!-- ROBOT_PANEL_ENTRY_END -->
